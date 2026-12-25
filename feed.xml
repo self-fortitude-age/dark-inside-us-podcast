@@ -1,0 +1,222 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>DARK INSIDE US</title>
+    <link>https://www.youtube.com/@DarkInsideUs</link>
+    <language>en</language>
+    <copyright>© 2026 DARK INSIDE US</copyright>
+    <lastBuildDate>Fri, 25 Dec 2026 13:53:56 +0000</lastBuildDate>
+    <atom:link href="https://self-fortitude-age.github.io/dark-inside-us-podcast/feed.xml" rel="self" type="application/rss+xml"/>
+    <description>Uninterrupted 2-hour neuroscience and behavioral science audio documentaries exploring brain glitches, perception illusions, sleep anomalies, and real human experiments.</description>
+    <itunes:subtitle>2-Hour Neuroscience, Brain Glitches &amp; Mind Documentary Sessions</itunes:subtitle>
+    <itunes:author>DARK INSIDE US</itunes:author>
+    <itunes:summary>Uninterrupted 2-hour neuroscience and behavioral science audio documentaries exploring brain glitches, perception illusions, sleep anomalies, and real human experiments.</itunes:summary>
+    <itunes:type>episodic</itunes:type>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:owner><itunes:name>DARK INSIDE US</itunes:name><itunes:email>jorge.saojorge.legiao@gmail.com</itunes:email></itunes:owner>
+    <itunes:image href="https://self-fortitude-age.github.io/dark-inside-us-podcast/podcast_cover_3000.jpg"/>
+    <image><url>https://self-fortitude-age.github.io/dark-inside-us-podcast/podcast_cover_3000.jpg</url><title>DARK INSIDE US</title><link>https://www.youtube.com/@DarkInsideUs</link></image>
+    <itunes:category text="Science"><itunes:category text="Social Sciences"/></itunes:category>
+    <itunes:category text="Health &amp; Fitness"><itunes:category text="Mental Health"/></itunes:category>
+    <item>
+      <title>2 Hours of Science Proving Your Reality Is an Illusion</title>
+      <description><![CDATA[Step into a two-hour uninterrupted journey through the hidden architecture of the human mind. This marathon session explores the fragile boundary between objective reality and the complex simulations constructed by your brain. From the unsettling precision of false memories to the biological mechanics of déjà vu, we dissect the cognitive illusions that define your daily existence. Designed for deep focus, late-night reflection, or long-distance travel, this compilation provides a continuous narrative on why our perceptions often fail us in the most fascinating ways.
+
+As you listen, you will discover why your brain intentionally deletes information and how it invents the world you see before your eyes. These are not merely glitches in the system; they are the fundamental features of being human. Turn down the lights, settle in, and prepare to confront the dark mysteries living inside your own mind.
+
+Chapters:
+00:00:00 Intro
+00:00:14 You have memories from when you were two years old. But science says that's impossible.
+00:12:47 Right now, time is moving slower for you than it will in ten years.
+00:32:51 Your eyes see reality. Your brain invents it.
+00:52:49 You walk into a room. You forget why. This is not a glitch.
+01:07:14 Déjà vu is not a glitch in the matrix. It's your brain checking its own work.
+01:23:26 In a crowded room, you hear your name. Even when no one said it.
+01:39:49 You just had a dream so real you weren't sure you'd woken up.
+
+#DarkInsideUs #Neuroscience #BrainGlitches #PsychologyDocumentary
+
+📺 Full visual breakdowns & archive on YouTube: https://www.youtube.com/@DarkInsideUs]]></description>
+      <guid isPermaLink="false">dark-inside-us-comp-vol_01</guid>
+      <pubDate>Fri, 25 Dec 2026 13:35:16 +0000</pubDate>
+      <enclosure url="https://github.com/self-fortitude-age/dark-inside-us-podcast/releases/download/audio-assets/dark-inside-us_Vol_01.mp3" length="111439636" type="audio/mpeg"/>
+      <itunes:title>2 Hours of Science Proving Your Reality Is an Illusion</itunes:title>
+      <itunes:duration>01:56:05</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
+      <title>Your Brain Tricks You With Midnight Voices</title>
+      <description><![CDATA[0:00 The Silent Whisper
+5:12 Neural Gate Failure
+11:34 Evolutionary Survival
+19:00 The Paralysis Loop
+
+📺 Watch this full episode on YouTube: https://youtu.be/UWxaarpj1y8
+📺 Full visual breakdowns & archive on YouTube: https://www.youtube.com/@DarkInsideUs]]></description>
+      <guid isPermaLink="false">dark-inside-us-ep-025</guid>
+      <pubDate>Mon, 07 Dec 2026 22:00:01 +0000</pubDate>
+      <enclosure url="https://github.com/self-fortitude-age/dark-inside-us-podcast/releases/download/audio-assets/dark-inside-us_ep_025.mp3" length="24707582" type="audio/mpeg"/>
+      <itunes:title>Your Brain Tricks You With Midnight Voices</itunes:title>
+      <itunes:duration>00:25:44</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:episode>25</itunes:episode>
+    </item>
+    <item>
+      <title>Who Is Really Driving Your Body?</title>
+      <description><![CDATA[0:00 The Hidden Knowledge
+5:32 The Autonomous Brain
+12:28 Subcortical Mastery
+20:03 The Passenger
+
+📺 Full visual breakdowns & archive on YouTube: https://www.youtube.com/@DarkInsideUs]]></description>
+      <guid isPermaLink="false">dark-inside-us-ep-023</guid>
+      <pubDate>Wed, 25 Nov 2026 15:23:56 +0000</pubDate>
+      <enclosure url="https://github.com/self-fortitude-age/dark-inside-us-podcast/releases/download/audio-assets/dark-inside-us_ep_023.mp3" length="26735860" type="audio/mpeg"/>
+      <itunes:title>Who Is Really Driving Your Body?</itunes:title>
+      <itunes:duration>00:27:51</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:episode>23</itunes:episode>
+    </item>
+    <item>
+      <title>Why Your Brain Imagines Your Worst Fears</title>
+      <description><![CDATA[0:00 The Uninvited Spark
+5:02 Evolutionary False Alarms
+11:11 The Suppression Trap
+18:48 Rewiring the Mind
+
+📺 Full visual breakdowns & archive on YouTube: https://www.youtube.com/@DarkInsideUs]]></description>
+      <guid isPermaLink="false">dark-inside-us-ep-022</guid>
+      <pubDate>Mon, 16 Nov 2026 10:13:21 +0000</pubDate>
+      <enclosure url="https://github.com/self-fortitude-age/dark-inside-us-podcast/releases/download/audio-assets/dark-inside-us_ep_022.mp3" length="24364668" type="audio/mpeg"/>
+      <itunes:title>Why Your Brain Imagines Your Worst Fears</itunes:title>
+      <itunes:duration>00:25:23</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:episode>22</itunes:episode>
+    </item>
+    <item>
+      <title>Why Your Brain Thinks You Are Dying As You Fall Asleep</title>
+      <description><![CDATA[0:00 The Sudden Drop
+6:31 Primordial Wiring
+12:33 The Chemical Tug Of War
+19:16 The Hyperarousal Loop
+
+📺 Full visual breakdowns & archive on YouTube: https://www.youtube.com/@DarkInsideUs]]></description>
+      <guid isPermaLink="false">dark-inside-us-ep-020</guid>
+      <pubDate>Wed, 11 Nov 2026 09:23:57 +0000</pubDate>
+      <enclosure url="https://github.com/self-fortitude-age/dark-inside-us-podcast/releases/download/audio-assets/dark-inside-us_ep_020.mp3" length="24827786" type="audio/mpeg"/>
+      <itunes:title>Why Your Brain Thinks You Are Dying As You Fall Asleep</itunes:title>
+      <itunes:duration>00:25:52</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:episode>20</itunes:episode>
+    </item>
+    <item>
+      <title>Why Your Brain Refuses to Forget</title>
+      <description><![CDATA[0:00 The 3 AM Trap
+6:08 The White Bear
+12:55 The Biological Cost
+19:44 Opening the Door
+
+📺 Full visual breakdowns & archive on YouTube: https://www.youtube.com/@DarkInsideUs]]></description>
+      <guid isPermaLink="false">dark-inside-us-ep-019</guid>
+      <pubDate>Mon, 09 Nov 2026 08:03:10 +0000</pubDate>
+      <enclosure url="https://github.com/self-fortitude-age/dark-inside-us-podcast/releases/download/audio-assets/dark-inside-us_ep_019.mp3" length="25907956" type="audio/mpeg"/>
+      <itunes:title>Why Your Brain Refuses to Forget</itunes:title>
+      <itunes:duration>00:26:59</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:episode>19</itunes:episode>
+    </item>
+    <item>
+      <title>The Blind Spot in Your Vision You've Never Seen</title>
+      <description><![CDATA[0:00 The Missing Gap
+5:40 The Neural Render
+13:45 Controlled Hallucination
+21:30 The Interior Architect
+
+📺 Full visual breakdowns & archive on YouTube: https://www.youtube.com/@DarkInsideUs]]></description>
+      <guid isPermaLink="false">dark-inside-us-ep-018</guid>
+      <pubDate>Thu, 05 Nov 2026 15:29:59 +0000</pubDate>
+      <enclosure url="https://github.com/self-fortitude-age/dark-inside-us-podcast/releases/download/audio-assets/dark-inside-us_ep_018.mp3" length="27649027" type="audio/mpeg"/>
+      <itunes:title>The Blind Spot in Your Vision You've Never Seen</itunes:title>
+      <itunes:duration>00:28:48</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:episode>18</itunes:episode>
+    </item>
+    <item>
+      <title>Why Your Brain Mourns Eras You Never Lived Through</title>
+      <description><![CDATA[0:00 The Phantom Ache
+6:18 Rewriting the Past
+14:18 The Evolutionary Loop
+20:59 Exiles in Time
+
+📺 Full visual breakdowns & archive on YouTube: https://www.youtube.com/@DarkInsideUs]]></description>
+      <guid isPermaLink="false">dark-inside-us-ep-017</guid>
+      <pubDate>Wed, 04 Nov 2026 09:15:52 +0000</pubDate>
+      <enclosure url="https://github.com/self-fortitude-age/dark-inside-us-podcast/releases/download/audio-assets/dark-inside-us_ep_017.mp3" length="26833030" type="audio/mpeg"/>
+      <itunes:title>Why Your Brain Mourns Eras You Never Lived Through</itunes:title>
+      <itunes:duration>00:27:57</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:episode>17</itunes:episode>
+    </item>
+    <item>
+      <title>Why Your Brain Refuses to Forget Your Worst Mistakes</title>
+      <description><![CDATA[0:00 The 120-Millisecond Trap
+5:30 The Architecture of Shame
+12:20 Breaking the Reconsolidation Loop
+19:27 Prisoners of the Mind
+
+📺 Full visual breakdowns & archive on YouTube: https://www.youtube.com/@DarkInsideUs]]></description>
+      <guid isPermaLink="false">dark-inside-us-ep-016</guid>
+      <pubDate>Mon, 02 Nov 2026 10:36:19 +0000</pubDate>
+      <enclosure url="https://github.com/self-fortitude-age/dark-inside-us-podcast/releases/download/audio-assets/dark-inside-us_ep_016.mp3" length="25854984" type="audio/mpeg"/>
+      <itunes:title>Why Your Brain Refuses to Forget Your Worst Mistakes</itunes:title>
+      <itunes:duration>00:26:56</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:episode>16</itunes:episode>
+    </item>
+    <item>
+      <title>Why You Crave Things You Don't Even Want</title>
+      <description><![CDATA[We spend our lives chasing things that leave us indifferent the moment we get them. This documentary explores the stark neurological divide between 'wanting' and 'liking'—revealing why our internal drive is engineered for the hunt rather than the prize. Discover how an ancient survival mechanism turns against us in the modern world. If you are fascinated by the hidden mechanics of the human mind, consider subscribing to DARK INSIDE US.
+
+0:00 The Empty Purchase
+6:35 Wanting Versus Liking
+13:03 The Prediction Trap
+19:18 The Downregulated Brain
+
+📺 Full visual breakdowns & archive on YouTube: https://www.youtube.com/@DarkInsideUs]]></description>
+      <guid isPermaLink="false">dark-inside-us-ep-015</guid>
+      <pubDate>Wed, 28 Oct 2026 14:10:53 +0000</pubDate>
+      <enclosure url="https://github.com/self-fortitude-age/dark-inside-us-podcast/releases/download/audio-assets/dark-inside-us_ep_015.mp3" length="25172988" type="audio/mpeg"/>
+      <itunes:title>Why You Crave Things You Don't Even Want</itunes:title>
+      <itunes:duration>00:26:13</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:episode>15</itunes:episode>
+    </item>
+    <item>
+      <title>Why Your Brain Refuses to Sit in Silence</title>
+      <description><![CDATA[0:00 The Idle Engine
+6:04 The Neural Gate
+12:55 Evolution's Signal
+19:38 The Internal Void
+
+📺 Full visual breakdowns & archive on YouTube: https://www.youtube.com/@DarkInsideUs]]></description>
+      <guid isPermaLink="false">dark-inside-us-ep-014</guid>
+      <pubDate>Mon, 26 Oct 2026 08:47:13 +0000</pubDate>
+      <enclosure url="https://github.com/self-fortitude-age/dark-inside-us-podcast/releases/download/audio-assets/dark-inside-us_ep_014.mp3" length="25889532" type="audio/mpeg"/>
+      <itunes:title>Why Your Brain Refuses to Sit in Silence</itunes:title>
+      <itunes:duration>00:26:58</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:episode>14</itunes:episode>
+    </item>
+  </channel>
+</rss>
